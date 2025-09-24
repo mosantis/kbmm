@@ -1,0 +1,47 @@
+{
+  "profiles": {
+    "iclever": {
+      "name": "iClever",
+      "description": "Built-in keyboard or standard external keyboard",
+      "keymap": {
+        "65": "delete",
+        "82": "insert",
+        "83": "end",
+        "84": "down_arrow",
+        "85": "page_down",
+        "86": "left_arrow",
+        "88": "right_arrow",
+        "89": "home",
+        "91": "up_arrow",
+        "92": "page_up"
+      }
+    },
+    "mackb": {
+      "name": "macOS Standard",
+      "description": "Built-in keyboard or standard external keyboard",
+      "keymap": {
+        "65": "delete",
+        "82": "insert",
+        "83": "end",
+        "84": "down_arrow",
+        "85": "page_down",
+        "86": "left_arrow",
+        "88": "right_arrow",
+        "89": "home",
+        "91": "up_arrow",
+        "92": "page_up"
+      }
+    },
+    "discovery": {
+      "name": "Keycode Discovery Profile",
+      "description": "Use this profile to capture unknown keycodes",
+      "keymap": {}
+    },
+  },
+  "active_profile": "iclever",
+  "settings": {
+    "auto_detect_keyboard": true,
+    "debug_mode": false,
+    "log_unknown_keys": true
+  }
+}
